@@ -167,6 +167,8 @@ without competing PRDs, duplicate orchestration or bypassed owner reviews.
 - [Market test plan](templates/market-test-plan.md), [test session guide and
   observation sheet](templates/test-session-guide.md) and
   [learning record](templates/learning-record.md) for market testing
+- [Setup and shutdown checklist](templates/market-test-setup-and-shutdown.md)
+  for the accounts, money, outreach and data a market test uses
 
 Templates are starting points; adapt them to the project and the person.
 

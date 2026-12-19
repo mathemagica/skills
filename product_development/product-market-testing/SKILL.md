@@ -77,6 +77,9 @@ or cause harm. Clearly disclose mocks and any limitations affecting the test.
 Use the [test plan](../templates/market-test-plan.md),
 [session guide and observation sheet](../templates/test-session-guide.md) and
 [learning record](../templates/learning-record.md) templates as starting points.
+Before a test that opens accounts, spends money or contacts people, list each in
+the [setup and shutdown checklist](../templates/market-test-setup-and-shutdown.md);
+when the test stops, work through its shutdown section.
 When asked only to plan, deliver the plan, drafts and an empty learning record
 marked pending; skip interpretation until results exist.
 
