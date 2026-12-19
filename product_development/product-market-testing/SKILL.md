@@ -19,13 +19,18 @@ Distinguish:
 - Value: whether the outcome improves their real work enough to matter.
 - Adoption: whether people return or incorporate it into their workflow.
 - Buying: budget, decision authority, alternatives and an actual purchasing step.
+- Timing: who makes the choice the product is meant to influence, when they
+  make it, and whether the product's signal or offer arrives before then.
 
 When alternatives exist, include a competitive question: what participants use
 now, and where practical a side-by-side check against the main alternatives on
 the same material. When the product claims to save time or money, plan a measured
 comparison with the participant's current method, not only their estimate.
 Start with checks the team can run without outside participants, such as
-confirming the artifact installs and works on a second machine.
+confirming the artifact installs and works on a second machine. When the
+product is built on data, check participants' claims about timing or volume in
+that data before the next round; date each check and keep the query so it can
+be rerun.
 
 Before choosing tests, look at comparable products for channel, pricing-model and
 team-size patterns: competitor pricing pages, founder case-study collections and

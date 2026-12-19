@@ -22,11 +22,12 @@ Delete sections that don't apply. Keep a small test's plan small.
 
 ## 2. Users, buyers and operators
 
-Who uses it, who pays, who sets it up. Note where these differ.
+Who uses it, who pays, who sets it up, and who makes the choice the product is
+meant to change. Note where these differ.
 
 ## 3. Uncertainties, ranked
 
-| ID | Uncertainty | Type (problem / usability / value / adoption / buying / channel) | Why it could change the decision |
+| ID | Uncertainty | Type (problem / usability / value / adoption / buying / timing / channel) | Why it could change the decision |
 | --- | --- | --- | --- |
 
 Include a competitive question when alternatives exist, and a time-to-value or
