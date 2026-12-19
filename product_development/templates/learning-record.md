@@ -21,8 +21,8 @@ observations exist; never fill it with hypothetical results.
 
 ## 2. Participants (de-identified)
 
-| Code | Role / segment | Channel | Relationship to owners | Incentive | Sessions |
-| --- | --- | --- | --- | --- | --- |
+| Code | Role / segment | In user or buyer group? | Direct or relayed | Channel | Relationship to owners | Incentive | Sessions |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 
 ## 3. Observations
 
