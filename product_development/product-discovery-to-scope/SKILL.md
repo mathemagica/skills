@@ -54,6 +54,8 @@ Include:
 - Which integrations will be real, simulated or manual, with implications for
   what the test can establish.
 - Success evidence, a bounded effort/cost hypothesis, and reasons to stop or narrow.
+- When buyers are a kind of business in a defined area, a rough count of them
+  (see [market research sources](../references/market-research-sources.md)).
 - Assumptions that need owner confirmation versus external user/buyer testing.
 
 Before asking for scope approval, present a plain-language

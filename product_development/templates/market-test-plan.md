@@ -20,6 +20,13 @@ Delete sections that don't apply. Keep a small test's plan small.
 | Comparable | Why comparable | Pricing | Channels | Revenue and date | Source (founder-reported or researched) |
 | --- | --- | --- | --- | --- | --- |
 
+### Reachable buyers (estimate, not demand evidence)
+
+| Buyer type | Area | Count and source (date) | Share likely to buy (assumption) | Price | Revenue range |
+| --- | --- | --- | --- | --- | --- |
+
+Compare the range with what the owners need before planning a build.
+
 ## 2. Users, buyers and operators
 
 Who uses it, who pays, who sets it up, and who makes the choice the product is
@@ -66,6 +73,9 @@ told about mocks and limitations.
 ## 8. Budget, time and shrink rules
 
 Cash cap, owner hours, and what gets cut first if recruiting falls short.
+Start recruiting first; finding participants usually takes longest. Note whether
+the test window falls in the buyers' busy or quiet season. Silence in a quiet
+season is inconclusive, not failure.
 
 ## 9. Open questions for the owners
 

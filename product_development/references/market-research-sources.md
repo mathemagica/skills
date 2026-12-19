@@ -20,6 +20,7 @@ confirm a service still exists and still works the same way before relying on it
 | Competitor reviews | Gaps and frustrations with existing options | Unhappy and very happy reviewers over-represented |
 | Launch platforms | How similar products are pitched and received | Attention is not purchase intent |
 | Search trends and traffic estimates | Direction of interest, rough competitor size | Relative or estimated, weakest for niche products |
+| Government business counts | How many businesses of the buyer's type exist in an area | Counts locations, lags by years, hides small cells |
 
 Record for each comparable: the source, whether figures are verified,
 founder-reported or estimated, and the date.
@@ -93,3 +94,25 @@ paid conversions or qualified waitlist signups, not upvotes.
   are least accurate for small sites; published comparisons show median errors
   around half of actual traffic or worse. Free tiers are limited. Use rank order
   among competitors, not absolute numbers.
+
+## Counting reachable buyers
+
+When the buyer is a type of business in a defined area, count them before
+building. A rough count can end an idea faster than any interview: if every
+plausible buyer paid, would revenue still fall short of what the owners need?
+
+- In the United States, Census County Business Patterns gives establishments by
+  industry code (NAICS), county and employee-size class. Nonemployer Statistics
+  covers one-person businesses, which are often a different buyer.
+- Limits to state in the plan: cells with very few businesses are suppressed;
+  the newest year usually lags by two or more years; establishments are
+  locations, not companies; one industry code can mix buyers and non-buyers, so
+  any share you assign is an estimate; businesses based outside the area that
+  serve it are missed.
+- Cross-check with state business registries, small-business loan records, trade
+  directories and review sites. Each has gaps and duplicates; record which you
+  used and the date.
+
+Then estimate a range: the count, the share likely to buy and the price. The
+share is an assumption until buyers are tested; label it so. Compare the range
+with the owners' own revenue needs and record it in the test plan.
