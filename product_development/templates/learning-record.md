@@ -59,3 +59,6 @@ Use once there are paying customers, from the payment provider and analytics:
 Recommendation (one of the owner's decision options), with the reasoning and the
 next assumption to test. Then the owners' actual decision, date and who decided.
 A recommendation is not a business commitment.
+
+If the decision is to stop or pause, also record what would have to change to
+reopen the idea and where the artifacts and data now live.
