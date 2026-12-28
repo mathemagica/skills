@@ -20,6 +20,22 @@ Delete sections that don't apply. Keep a small test's plan small.
 | Comparable | Why comparable | Pricing | Channels | Revenue and date | Source (founder-reported or researched) |
 | --- | --- | --- | --- | --- | --- |
 
+### Reachable buyers (estimate, not demand evidence)
+
+Record buyer type, area, dated source, distinct purchasing businesses (B),
+how locations were grouped, channel, sales window and owners' target period.
+Label assumptions. First check the ceiling if every eligible buyer buys.
+
+| Case | Eligible share E | Channel reach among eligible R | Conversion among reached C | Annual price P | Ceiling B × E × P | Expected ARR at window end (ceiling × R × C) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Low | | | | | | |
+| Plausible | | | | | | |
+| Optimistic | | | | | | |
+
+Compare with the owners' goal over the same period before building. Separate
+one-time sales from subscriptions. For take-home goals, estimate revenue earned
+in that period less acquisition and servicing costs. Do not use ending ARR as cash earned.
+
 ## 2. Users, buyers and operators
 
 Who uses it, who pays, who sets it up, and who makes the choice the product is
@@ -66,6 +82,9 @@ told about mocks and limitations.
 ## 8. Budget, time and shrink rules
 
 Cash cap, owner hours, and what gets cut first if recruiting falls short.
+Start recruiting first; finding participants usually takes longest. Note whether
+the test window falls in the buyers' busy or quiet season. Silence in a quiet
+season is inconclusive, not failure.
 
 ## 9. Open questions for the owners
 

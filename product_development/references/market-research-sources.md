@@ -20,6 +20,7 @@ confirm a service still exists and still works the same way before relying on it
 | Competitor reviews | Gaps and frustrations with existing options | Unhappy and very happy reviewers over-represented |
 | Launch platforms | How similar products are pitched and received | Attention is not purchase intent |
 | Search trends and traffic estimates | Direction of interest, rough competitor size | Relative or estimated, weakest for niche products |
+| Government business counts | Approximate size of a local market | Counting units vary, data can lag and small cells may be suppressed |
 
 Record for each comparable: the source, whether figures are verified,
 founder-reported or estimated, and the date.
@@ -93,3 +94,42 @@ paid conversions or qualified waitlist signups, not upvotes.
   are least accurate for small sites; published comparisons show median errors
   around half of actual traffic or worse. Free tiers are limited. Use rank order
   among competitors, not absolute numbers.
+
+## Counting reachable buyers
+
+When the buyer is a type of business in a defined area, count them before
+building. A rough count can end an idea faster than any interview: if every
+plausible buyer paid, would revenue still fall short of what the owners need?
+
+- In the United States, Census County Business Patterns gives establishments by
+  industry code (NAICS), county and employee-size class. Census
+  [Nonemployer Statistics](https://www.census.gov/econ/overview/mu0500.html)
+  covers businesses with no paid employees, including partnerships and
+  corporations. The count does not tell you how many owners each business has.
+- Limits to state in the plan: cells with very few businesses are suppressed;
+  the newest year usually lags by two or more years; establishments are
+  locations, not companies; one industry code can mix buyers and non-buyers, so
+  any share you assign is an estimate; businesses based outside the area that
+  serve it are missed.
+- Cross-check with state business registries, small-business loan records, trade
+  directories and review sites. Each has gaps and duplicates; record which you
+  used and the date.
+
+Count distinct businesses with purchasing authority. Ten locations with one
+central contract count as one buyer. If branches buy independently, count each
+and match the price to that unit. Document uncertainty when only location counts exist.
+
+1. Check the ceiling first. Multiply distinct businesses by the eligible share
+   and annual subscription price per customer. If even selling to every eligible
+   buyer falls short, revisit the segment, price or goal before building.
+2. Pick a channel and a sales window. Estimate annual recurring revenue (ARR)
+   at the end of that window as businesses × eligible share × share of eligible
+   buyers reachable through that channel × conversion among those reached ×
+   annual subscription price per customer. Count only subscriptions expected to
+   remain active. Show low, plausible and optimistic cases. Label assumptions
+   and cite evidence for measured inputs.
+3. Compare like periods. ARR is a run rate. For an annual take-home goal, use
+   subscription revenue expected during that year, accounting for start dates
+   and cancellations. Show one-time sales separately and subtract estimated
+   acquisition and servicing costs for that year. Flag other expenses or taxes
+   omitted from this rough check.
